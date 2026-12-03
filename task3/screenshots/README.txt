@@ -1,0 +1,1 @@
+No dashboard screenshots are included yet. Add at least two genuine screenshots of the completed Superset dashboard, or the assignment-approved DHIS2 Data Visualizer fallback screenshots, before claiming Task 3 complete.

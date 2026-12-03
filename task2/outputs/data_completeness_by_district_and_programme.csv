@@ -1,0 +1,40 @@
+district_name,programme,months_expected,months_reported,completeness_pct
+Bo,Malaria,12,12,100.0
+Bombali,Malaria,12,11,91.67
+Bonthe,Malaria,12,10,83.33
+Kailahun,Malaria,12,12,100.0
+Kambia,Malaria,12,12,100.0
+Kenema,Malaria,12,12,100.0
+Koinadugu,Malaria,12,10,83.33
+Kono,Malaria,12,10,83.33
+Moyamba,Malaria,12,12,100.0
+Port Loko,Malaria,12,11,91.67
+Pujehun,Malaria,12,11,91.67
+Tonkolili,Malaria,12,12,100.0
+Western Area,Malaria,12,12,100.0
+Bo,Maternal health,12,12,100.0
+Bombali,Maternal health,12,11,91.67
+Bonthe,Maternal health,12,10,83.33
+Kailahun,Maternal health,12,12,100.0
+Kambia,Maternal health,12,12,100.0
+Kenema,Maternal health,12,12,100.0
+Koinadugu,Maternal health,12,10,83.33
+Kono,Maternal health,12,10,83.33
+Moyamba,Maternal health,12,12,100.0
+Port Loko,Maternal health,12,11,91.67
+Pujehun,Maternal health,12,12,100.0
+Tonkolili,Maternal health,12,12,100.0
+Western Area,Maternal health,12,12,100.0
+Bo,Immunisation,12,10,83.33
+Bombali,Immunisation,12,10,83.33
+Bonthe,Immunisation,12,9,75.0
+Kailahun,Immunisation,12,10,83.33
+Kambia,Immunisation,12,10,83.33
+Kenema,Immunisation,12,10,83.33
+Koinadugu,Immunisation,12,9,75.0
+Kono,Immunisation,12,10,83.33
+Moyamba,Immunisation,12,10,83.33
+Port Loko,Immunisation,12,9,75.0
+Pujehun,Immunisation,12,9,75.0
+Tonkolili,Immunisation,12,10,83.33
+Western Area,Immunisation,12,10,83.33

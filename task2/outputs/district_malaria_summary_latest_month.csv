@@ -1,0 +1,14 @@
+district_name,period_name,malaria_rdt_positive,malaria_rdt_tests_conducted,malaria_rdt_positivity_rate_pct,data_quality_flag
+Kailahun,November 2026,4929.0,6125.0,80.4734693877551,OK
+Port Loko,November 2026,4654.0,6040.0,77.05298013245033,OK
+Kenema,November 2026,3579.0,4653.0,76.91811734364926,OK
+Western Area,November 2026,3696.0,4917.0,75.16778523489933,OK
+Moyamba,November 2026,3249.0,4348.0,74.72401103955842,OK
+Bombali,November 2026,2939.0,3944.0,74.5182555780933,OK
+Kambia,November 2026,4859.0,6739.0,72.10268585843598,OK
+Tonkolili,November 2026,8148.0,11360.0,71.72535211267606,OK
+Bo,November 2026,14898.0,24975.0,59.651651651651655,OK
+Pujehun,November 2026,128.0,220.0,58.18181818181818,OK
+Bonthe,November 2026,,,,MISSING RDT DATA
+Koinadugu,November 2026,,,,MISSING RDT DATA
+Kono,November 2026,,,,MISSING RDT DATA

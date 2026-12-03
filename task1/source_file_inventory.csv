@@ -1,0 +1,5 @@
+programme_or_file,path,status,notes
+Malaria,task1/raw_data/malaria_data.csv,Received,RDT positive and negative counts; proxies used for confirmed cases and tests conducted.
+Maternal health,task1/raw_data/maternal_health_data.csv,Received,ANC 1st visit indicator.
+Immunisation,task1/raw_data/immunisation_data.csv,Received,Penta 3 Coverage <1y indicator; district-level export.
+Organisation unit hierarchy,task1/raw_data/organisation_units.csv,Outstanding,Separate DHIS2 district-to-parent-region export not yet obtained. A clearly labelled template is supplied; it is not a source export.
